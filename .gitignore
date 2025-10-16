@@ -1,0 +1,30 @@
+# Node.js modules directory
+web-ui/node_modules
+
+# npm log files
+web-ui/npm-debug.log
+web-ui/yarn-debug.log
+web-ui/yarn-error.log
+
+# Environment variables file
+web-ui/.env
+
+# macOS specific files
+web-ui/.DS_Store
+
+# Windows specific files
+web-ui/Thumbs.db
+
+# Coverage directory used by tools like istanbul
+web-ui/coverage/
+
+# Dependency directory
+web-ui/bower_components/
+
+# Optional npm lock files
+web-ui/package-lock.json
+web-ui/yarn.lock
+
+# Build files
+web-ui/dist/
+web-ui/build/
